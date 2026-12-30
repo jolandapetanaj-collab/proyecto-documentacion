@@ -20,3 +20,10 @@ En 2015 llegó una versión nueva, llamada ES6, con muchas mejoras.
 ## Más información
 
 - [JavaScript en MDN](https://developer.mozilla.org/es/docs/Web/JavaScript) 
+
+## Ejemplo
+
+```javascript
+const nombre = "Luna";
+console.log("Hola " + nombre);
+```
