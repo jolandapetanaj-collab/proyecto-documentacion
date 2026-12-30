@@ -20,3 +20,11 @@ HTML funciona con etiquetas. Casi todas se abren y se cierran.
 ## Más información
 
 - [HTML en MDN](https://developer.mozilla.org/es/docs/Web/HTML) 
+
+## Ejemplo
+
+```html
+<h1>Clínica veterinaria</h1>
+<p>Pide tu cita aquí.</p>
+<button>Pedir cita</button>
+```
