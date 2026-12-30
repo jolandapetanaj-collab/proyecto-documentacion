@@ -15,6 +15,8 @@ Palabras importantes del desarrollo web.
 - **Commit:** una versión guardada del proyecto.
 - **Rama:** una línea de trabajo separada de la principal.
 - **Merge:** unir una rama con otra.
+- **Conflicto:** cuando dos ramas cambian la misma parte de un archivo.
+- **Push:** subir los commits a GitHub.
 
 ## Más información
 
