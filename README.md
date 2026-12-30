@@ -35,6 +35,13 @@ También tiene una parte de backend, que es lo que el usuario no ve.
 ### Recursos
 
 - [Glosario](recursos/glosario.md)
+
+### Imágenes
+
+- [Commit inicial](imagenes/commit-inicial.png)
+- [Árbol de ramas](imagenes/arbol-ramas.png)
+- [Conflicto](imagenes/conflicto.png)
+
 ## Contribuciones
 
 Este proyecto es una tarea de clase.
