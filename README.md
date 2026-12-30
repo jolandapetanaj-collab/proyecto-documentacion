@@ -23,3 +23,8 @@ También tiene una parte de backend, que es lo que el usuario no ve.
 - [CSS avanzado](frontend/css-avanzado.md)
 - [JavaScript moderno](frontend/javascript-moderno.md)
 - [Frameworks](frontend/frameworks.md) 
+
+## Contribuciones
+
+Este proyecto es una tarea de clase.
+Si encuentras un error, puedes abrir un issue en GitHub.
