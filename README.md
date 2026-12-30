@@ -31,6 +31,10 @@ También tiene una parte de backend, que es lo que el usuario no ve.
 - [APIs REST](backend/apis-rest.md)
 - [Seguridad](backend/seguridad.md)
 
+
+### Recursos
+
+- [Glosario](recursos/glosario.md)
 ## Contribuciones
 
 Este proyecto es una tarea de clase.
