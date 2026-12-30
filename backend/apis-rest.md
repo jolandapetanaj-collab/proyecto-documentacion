@@ -27,3 +27,13 @@ En la web de una clínica veterinaria:
 ## Más información
 
 - [Métodos HTTP en MDN](https://developer.mozilla.org/es/docs/Web/HTTP/Methods) 
+
+## Ejemplo de respuesta en JSON
+
+```json
+{
+  "mascota": "Luna",
+  "fecha": "2027-01-15",
+  "hora": "10:30"
+}
+```
