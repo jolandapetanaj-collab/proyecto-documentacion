@@ -15,14 +15,21 @@ También tiene una parte de backend, que es lo que el usuario no ve.
 
 - [Qué es el desarrollo web](introduccion/que-es-desarrollo-web.md)
 - [Historia](introduccion/historia.md)
-- [Tecnologías actuales](introduccion/tecnologias-actuales.md) 
+- [Tecnologías actuales](introduccion/tecnologias-actuales.md)
 
 ### Frontend
 
 - [HTML básico](frontend/html-basico.md)
 - [CSS avanzado](frontend/css-avanzado.md)
 - [JavaScript moderno](frontend/javascript-moderno.md)
-- [Frameworks](frontend/frameworks.md) 
+- [Frameworks](frontend/frameworks.md)
+
+### Backend
+
+- [Servidores](backend/servidores.md)
+- [Bases de datos](backend/bases-de-datos.md)
+- [APIs REST](backend/apis-rest.md)
+- [Seguridad](backend/seguridad.md)
 
 ## Contribuciones
 
