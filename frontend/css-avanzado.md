@@ -21,3 +21,12 @@ Para hacerlo se usan las **media queries**.
 ## Más información
 
 - [CSS en MDN](https://developer.mozilla.org/es/docs/Web/CSS) 
+
+## Ejemplo
+
+```css
+button {
+  background-color: green;
+  color: white;
+}
+```
