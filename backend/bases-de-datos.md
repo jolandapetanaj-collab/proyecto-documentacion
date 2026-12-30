@@ -21,3 +21,11 @@ Estas cuatro operaciones se llaman **CRUD**.
 
 - [MySQL](https://www.mysql.com)
 - [MongoDB](https://www.mongodb.com) 
+
+## Ejemplo
+
+Esta consulta busca todas las citas de hoy:
+
+```sql
+SELECT * FROM citas WHERE fecha = CURRENT_DATE;
+```
